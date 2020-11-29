@@ -9,5 +9,7 @@
 
 ### 実行コマンド
 ```
-node bin/www
+node ./bin/www
+または
+yarn start
 ```
