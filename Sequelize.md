@@ -75,7 +75,7 @@ sequelize db:create # dbを作成
 sequelize db:migrate # migrate実行
 sequelize db:migrate:undo:all # 実行されたmigrateを全て取り消し
 sequelize db:seed:all # 設定されていたseedファイルをmigrate
-seqeulize db:seed:undo:all # seedファイルのmigrateを全て取り消し
+sequelize db:seed:undo:all # seedファイルのmigrateを全て取り消し
 ```
 
 ### seeder
