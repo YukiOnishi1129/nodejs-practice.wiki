@@ -77,3 +77,11 @@ sequelize db:migrate:undo:all # 実行されたmigrateを全て取り消し
 sequelize db:seed:all # 設定されていたseedファイルをmigrate
 seqeulize db:seed:undo:all # seedファイルのmigrateを全て取り消し
 ```
+
+### seeder
+```
+sequelize seed:generate --name 作成するファイル名
+
+// 例
+sequelize seed:generate --name sample-user
+```
